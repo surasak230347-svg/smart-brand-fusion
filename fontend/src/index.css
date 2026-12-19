@@ -1,0 +1,214 @@
+:root {
+  --sbf-cyan: #00b4f0;
+  --sbf-cyan-dark: #0284c7;
+  --sbf-bg: #f4f6f9;
+  --sbf-surface: #ffffff;
+  --sbf-border: #e2e8f0;
+  --sbf-text: #334155;
+  --sbf-muted: #64748b;
+  --sbf-sans: 'Noto Sans Thai', 'Sarabun', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--sbf-bg);
+  color: var(--sbf-text);
+  font-family: var(--sbf-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+.sbf-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.sbf-top-btn:hover {
+  background-color: #f1f5f9;
+  color: #0284c7;
+}
+
+.sbf-top-btn.active {
+  color: #00a8e8;
+  font-weight: 600;
+}
+
+.sbf-sidebar-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 18px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sbf-sidebar-btn:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.sbf-sidebar-btn.active {
+  background-color: #00b4f0;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.sbf-card {
+  background-color: #ffffff;
+  border: 1px solid #e9eef5;
+  border-radius: 6px;
+  padding: 24px 20px 22px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.sbf-card:hover {
+  transform: translateY(-2px);
+  border-color: #00b4f0;
+  box-shadow: 0 8px 20px rgba(0, 180, 240, 0.14);
+}
+
+.sbf-card:active {
+  transform: translateY(0);
+}
+
+.sbf-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #ffffff;
+  color: #0284c7;
+  border: 1px solid #bae6fd;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.sbf-pill-btn:hover {
+  background-color: #e0f2fe;
+}
+
+.sbf-tab-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.sbf-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f8fafc;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.sbf-tab-btn:hover {
+  background-color: #f0f9ff;
+  border-color: #7dd3fc;
+  color: #0284c7;
+}
+
+.sbf-tab-btn.active {
+  background-color: #00b4f0;
+  border-color: #00b4f0;
+  color: #ffffff;
+}
+
+.sbf-tab-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background-color: rgba(15, 23, 42, 0.08);
+  color: inherit;
+}
+
+.sbf-tab-btn.active .sbf-tab-badge {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .sbf-printable-bill,
+  .sbf-printable-bill * {
+    visibility: visible !important;
+  }
+  .sbf-printable-bill {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 16px !important;
+    background: #ffffff !important;
+  }
+  .sbf-no-print {
+    display: none !important;
+  }
+}

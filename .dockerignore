@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.pyc
+fontend/node_modules
+mockup/node_modules
+mysql_data
+.git

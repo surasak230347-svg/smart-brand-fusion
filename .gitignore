@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build & cache
+dist/
+**/dist/
+.vite/
+**/.vite/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & secrets
+.env
+
+# Docker database data
+mysql_data/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
